@@ -13,7 +13,7 @@
 ![финал прил](img\final.png)
 
 ## Запустить
-1. клонировать репозиторий **git clone https://github.com/myriton/Flutter_Lab9.git**
+1. клонировать репозиторий **git clone (https://github.com/dasss67)**
 2. установить зависимости **flutter pub get**
 3. запустить **flutter run -d chrome**
 
